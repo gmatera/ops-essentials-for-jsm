@@ -22,7 +22,7 @@ searchable.
   Data leaves Atlassian only towards the messaging channels you configure.
 
 **[Get it on the Atlassian Marketplace](https://marketplace.atlassian.com/apps/2213311074/ops-essentials-for-jira-service-management?utm_source=site&utm_medium=app-page&utm_campaign=ops-essentials-jsm)**:
-priced per agent, with a 30-day free trial.
+free for up to 10 users, then 1 USD per user per month, with a 30-day free trial.
 
 ## See it in two minutes
 
