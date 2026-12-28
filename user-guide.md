@@ -69,8 +69,8 @@ fails. For example, a backup that runs every night at 2:00:
   exit code).
 - **Pause** stops the checks of a heartbeat; **Resume** starts them again.
 - **Deleting a heartbeat** makes its address stop working and closes its open alert, if any.
-- Each address contains a random token of 32 characters. If an address leaks, regenerate its token: the
-  address changes, so update the jobs that call it.
+- Each address contains a random token of 32 characters. If an address leaks, create a new heartbeat, update
+  the jobs that call it and delete the old one: its address stops working at once.
 
 ## Reports
 
@@ -100,8 +100,8 @@ In **Stakeholders**, add one or more channels:
 - **E-mail:** through **SendGrid** or **Resend**, with your API key, the recipients (separated by commas) and a
   sender address verified with your e-mail provider.
 
-Press **Send test** to check each channel. Webhook addresses and API keys are stored encrypted and are never
-shown again after you save them.
+Press **Send test** to check each channel. Webhook addresses and API keys are stored encrypted and are not
+shown again in the channel settings. If a delivery fails, the error shown to administrators may quote the address.
 
 ### Rules
 

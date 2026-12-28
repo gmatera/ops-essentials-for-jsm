@@ -3,7 +3,7 @@ title: "Data Processing Addendum: Ops Essentials for Jira Service Management"
 description: Data Processing Addendum (GDPR Article 28) for Ops Essentials for Jira Service Management.
 ---
 
-*Last updated: 29 October 2026.*
+*Last updated: 28 December 2026.*
 
 This Data Processing Addendum ("DPA") forms part of the agreement under which the customer ("Customer") uses
 the Atlassian Marketplace app **Ops Essentials for Jira Service Management** (the "App") provided under the
@@ -41,7 +41,7 @@ The Provider:
    configuring and using the App;
 2. ensures that anyone authorized to process the data is bound by confidentiality;
 3. implements appropriate technical and organizational measures (Article 32 GDPR). The App runs only on
-   Atlassian's Forge platform with no servers of the Provider, limits its settings to Jira administrators,
+   Atlassian's Forge platform with no servers of the Provider, offers its settings on a page in Jira administration,
    protects heartbeat addresses with random tokens and stores webhook addresses and API keys encrypted;
 4. engages Atlassian (Forge hosting) as the only sub-processor, which the Customer authorizes, and will
    inform the Customer of any intended change, giving it the opportunity to object;

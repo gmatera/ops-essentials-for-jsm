@@ -3,7 +3,7 @@ title: "Privacy Policy: Ops Essentials for Jira Service Management"
 description: What data Ops Essentials for Jira Service Management processes, why, where it is kept and for how long.
 ---
 
-*Last updated: 29 October 2026.*
+*Last updated: 28 December 2026.*
 
 This policy explains what data the Atlassian Marketplace app **Ops Essentials for Jira Service Management**
 (the "App") processes, why, where it is kept and for how long. The App is provided under the Steadyseam brand
@@ -14,7 +14,7 @@ policy. Contact: **support@steadyseam.com**.
 
 The App adds heartbeat monitoring, operations reports, stakeholder updates and an alert archive to Jira
 Service Management Cloud. It runs on Atlassian's Forge platform and has no servers of its own: we do not
-receive or see the data it stores. Data leaves Atlassian only if your organization configures a stakeholder
+receive or see the data it stores, apart from the technical logs described in section 5. Data leaves Atlassian only if your organization configures a stakeholder
 channel (section 3).
 
 ## 2. Data processed by the App
@@ -44,14 +44,16 @@ with them.
 
 - Archived alerts: for the number of months set in the App's settings (0 keeps them forever). Older alerts
   are deleted once a day, together with the log of the updates sent about them.
-- Heartbeats: only the last call is kept for each heartbeat.
+- Heartbeats: only the last successful call and the last reported failure are kept for each heartbeat.
 - Settings, heartbeats, channels and rules: until an administrator deletes them.
 - When the App is uninstalled, Atlassian deletes the data stored by the App according to its data retention
   policy for Forge apps.
 
 ## 5. Logs and tracking
 
-The App's technical logs contain counts, errors and the structure of responses, not the content of alerts.
+The App's technical logs contain identifiers, counts, errors and the structure of responses. The App does not
+write alert content to its logs on purpose, but errors returned by Atlassian's services are logged as received
+and may quote it.
 Atlassian lets us see them only within the limits it sets. The App uses no usage analytics and no tracking, and
 sends no data to Steadyseam.
 
@@ -69,7 +71,7 @@ with your data protection authority (in Italy, the Garante per la protezione dei
 
 ## 7. Security
 
-The App's page is available only to Jira administrators. Heartbeat addresses are protected by random tokens,
+The App's page is in Jira administration. Heartbeat addresses are protected by random tokens,
 CSV exports by one-time links valid for 10 minutes, and webhook addresses and API keys are stored encrypted.
 See the [security page](security.md).
 
