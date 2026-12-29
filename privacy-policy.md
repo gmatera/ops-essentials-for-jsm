@@ -3,11 +3,11 @@ title: "Privacy Policy: Ops Essentials for Jira Service Management"
 description: What data Ops Essentials for Jira Service Management processes, why, where it is kept and for how long.
 ---
 
-*Last updated: 28 December 2026.*
+*Last updated: 30 December 2026.*
 
 This policy explains what data the Atlassian Marketplace app **Ops Essentials for Jira Service Management**
 (the "App") processes, why, where it is kept and for how long. The App is provided under the Steadyseam brand
-by **Sasso di Matera Giuseppe S.a.s.** (Via Clefi 2, 20146 Milano (MI), Italy, VAT IT13043470965), "we" in this
+by **Sassi di Matera Giuseppe S.a.s.** (Via Clefi 2, 20146 Milano (MI), Italy, VAT IT13043470965), "we" in this
 policy. Contact: **support@steadyseam.com**.
 
 ## 1. How the App works

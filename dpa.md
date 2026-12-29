@@ -3,11 +3,11 @@ title: "Data Processing Addendum: Ops Essentials for Jira Service Management"
 description: Data Processing Addendum (GDPR Article 28) for Ops Essentials for Jira Service Management.
 ---
 
-*Last updated: 28 December 2026.*
+*Last updated: 30 December 2026.*
 
 This Data Processing Addendum ("DPA") forms part of the agreement under which the customer ("Customer") uses
 the Atlassian Marketplace app **Ops Essentials for Jira Service Management** (the "App") provided under the
-Steadyseam brand by **Sasso di Matera Giuseppe S.a.s.** (Via Clefi 2, 20146 Milano (MI), Italy, VAT
+Steadyseam brand by **Sassi di Matera Giuseppe S.a.s.** (Via Clefi 2, 20146 Milano (MI), Italy, VAT
 IT13043470965) ("Provider"). It applies to personal data processed by the App on behalf of the Customer, as
 required by Article 28 of Regulation (EU) 2016/679 ("GDPR") and by similar laws.
 

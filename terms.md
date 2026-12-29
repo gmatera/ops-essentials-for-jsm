@@ -10,7 +10,7 @@ provider-specific terms.
 
 ## Provider-specific terms
 
-1. **Provider.** Sasso di Matera Giuseppe S.a.s. (brand Steadyseam), Via Clefi 2, 20146 Milano (MI), Italy,
+1. **Provider.** Sassi di Matera Giuseppe S.a.s. (brand Steadyseam), Via Clefi 2, 20146 Milano (MI), Italy,
    VAT IT13043470965. Contact: support@steadyseam.com.
 2. **Data protection.** The Provider's Data Processing Addendum
    (https://steadyseam.com/ops-essentials-for-jsm/dpa.html) and Privacy Policy
